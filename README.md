@@ -13,7 +13,7 @@
 | **دانلود مستقیم APK** | [mogap.apk](https://github.com/kmdnne3-lang/mogap-app/raw/main/mogap.apk) |
 | صفحه معرفی و تبلیغ | [kmdnne3-lang.github.io/mogap-app](https://kmdnne3-lang.github.io/mogap-app/) |
 
-- **نسخه فعلی:** 2.6.0 (versionCode 18)
+- **نسخه فعلی:** 2.6.1 (versionCode 18)
 - **حجم فایل:** حدود ۳ مگابایت
 - **سیستم موردنیاز:** اندروید ۶ به بالا
 
